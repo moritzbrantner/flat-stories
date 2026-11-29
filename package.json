@@ -27,6 +27,7 @@
   "dependencies": {
     "@moenarch/editor-core": "^0.4.1",
     "@moritzbrantner/layer-editor": "^0.2.1",
+    "@moritzbrantner/ui": "github:moritzbrantner/ui#main",
     "next": "16.4.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -44,5 +45,8 @@
     "typescript": "5.9.3",
     "vitest": "4.1.12"
   },
-  "packageManager": "bun@1.4.4"
+  "packageManager": "bun@1.4.4",
+  "trustedDependencies": [
+    "@moritzbrantner/ui"
+  ]
 }
