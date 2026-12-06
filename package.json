@@ -28,19 +28,19 @@
     "@moenarch/editor-core": "^0.4.1",
     "@moritzbrantner/layer-editor": "^0.2.1",
     "@moritzbrantner/ui": "github:moritzbrantner/ui#main",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "6.9.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.13",
+    "@testing-library/user-event": "14.6.14",
     "@types/node": "24.19.4",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.0",
     "jsdom": "26.1.0",
     "typescript": "5.9.3",
     "vitest": "4.1.12"
